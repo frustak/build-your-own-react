@@ -11,3 +11,6 @@ ReactDOM.render(element, container);
 
 const node = document.createElement(element.type);
 node["title"] = element.props.title;
+
+const text = document.createTextNode("");
+text["nodeValue"] = element.props.children;
