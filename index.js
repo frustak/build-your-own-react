@@ -20,8 +20,13 @@ function createTextElement(text) {
   };
 }
 
+function render(element, container) {
+  // TODO create dom nodes
+}
+
 const Didact = {
   createElement,
+  render,
 };
 
 /** @jsx Didact.createElement */
@@ -33,4 +38,4 @@ const element = (
 );
 
 const container = document.getElementById("root");
-ReactDOM.render(element, container);
+Didact.render(element, container);
