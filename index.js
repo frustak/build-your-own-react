@@ -37,7 +37,12 @@ function createDom(fiber) {
 }
 
 function render(element, container) {
-  // TODO set next unit of work
+  nextUnitOfWork = {
+    dom: container,
+    prrops: {
+      children: [element],
+    },
+  };
 }
 
 let nextUnitOfWork = null;
@@ -54,7 +59,9 @@ function workLoop(deadline) {
 requestIdleCallback(workLoop);
 
 function performUnitOfWork(nextUnitOfWork) {
-  // TODO
+  // TODO add dome node
+  // TODO create new fibers
+  // TODO return next unit of work
 }
 
 const Didact = {
